@@ -6,7 +6,7 @@ lazy val root = (project in file("."))
   .settings(
     name := "iceberg-scala",
     libraryDependencies ++= Seq(
-      "org.apache.iceberg" % "iceberg-api" % "1.6.1",
-      "org.apache.iceberg" % "iceberg-core" % "1.6.1"
+      "org.apache.iceberg" % "iceberg-api" % "1.11.0",
+      "org.apache.iceberg" % "iceberg-core" % "1.11.0"
     )
   )
